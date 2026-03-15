@@ -1,0 +1,17 @@
+[project]
+name = "geocode-streets"
+version = "0.1.0"
+description = "Geocode street names against Overpass and return a midpoint on the matched way geometry."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+geocode-streets = "geocode_streets.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
